@@ -1,5 +1,3 @@
-# 📖 Documentation
-
 > [!WARNING]
 > You should initialize **ONLY ONE** client per project. Some features may **NOT** function otherwise. Preferably, use a shared file across the project.
 
