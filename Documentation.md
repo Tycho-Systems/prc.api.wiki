@@ -16,7 +16,7 @@ client = PRC()
 ***
 
 ## Private Server API
-The private server handler allows you to interact with PRC [ER:LC private server APIs](https://apidocs.policeroleplay.community/for-developers/api-reference).
+The private server handler allows you to interact with PRC [ER:LC private server HTTP APIs](https://apidocs.policeroleplay.community/for-developers/api-reference).
 
 ###### Get started with the server handler using a server key.
 ```python
