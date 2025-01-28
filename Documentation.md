@@ -157,7 +157,7 @@ async def commands.run(
 ##### Run a Raw Command
 
 > [!CAUTION]
-> The raw `command` string is passed **AS-IS** to the API. Be wary of what you use. Consider using `commands.run` or other built-in methods instead.
+> The raw `command` string is sent **AS-IS** to the API **WITH NO** sanitization. Be wary of what you pass in. Consider using `commands.run` or other built-in methods instead.
 
 ```python
 async def commands._raw(command: str)
