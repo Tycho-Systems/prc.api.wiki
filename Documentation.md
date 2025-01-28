@@ -23,10 +23,11 @@ The private server handler allows you to interact with PRC [ER:LC private server
 server = client.get_server()
 ```
 
-| **Argument**         | **Default**          | **Description**                                                                                                                                                                                                                                                                                                                                                                                                                   |
-|----------------------|----------------------|-----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
-| `server_key?`        | `default_server_key` | Your server API key ([retrieve](https://apidocs.policeroleplay.community/#authentication:~:text=Requests%20that%20interact%20with%20a%20private%20server%27s%20information%20will%20need%20a%20server%2Dspecific%20key%20supplied%20in%20the%20%22Server%2DKey%22%20header.%20The%20server%20key%20is%20obtained%20from%20the%20ER%3ALC%20settings%20UI%20and%20should%20be%20supplied%20to%20you%20by%20the%20server%20owner.)). |
-| `ignore_global_key?` | `False`              | Whether to avoid using the global authorization key provided on client initialization.                                                                                                                                                                                                                                                                                                                                            |
+| **Argument**         | **Default**          | **Description**                                                                             |
+|----------------------|----------------------|---------------------------------------------------------------------------------------------|
+| `server_key?`        | `default_server_key` | Your server API key ([retrieve](https://apidocs.policeroleplay.community/#authentication)). |
+| `ignore_global_key?` | `False`              | Whether to avoid using the global authorization key provided on client initialization.      |
+
 
 By default, all methods in the server handler are cached for `5` seconds. Since most data returned by the API is *not* live data and is usually cached for some durations, this is the approach we recommended going with.  
 
