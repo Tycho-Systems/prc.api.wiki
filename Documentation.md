@@ -98,7 +98,7 @@ The `server.logs` module allows you to retrieve various logs from the server.
 > After running this method, you can access the latest join date for a player at `ServerPlayer.joined_at`. The example below clarifies this.
 > ```python
 > players = await server.get_players()
-> await server.get_joins() # you can even run it AFTER getting players!
+> await server.get_joins() # you can even get joins AFTER players
 > for player in players:
 >   print(player.joined_at or "no log found :(") # // datetime.datetime(2025, 1, 1, 1, 1, 1, 100000)
 > ```
