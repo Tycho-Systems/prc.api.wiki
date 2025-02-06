@@ -138,14 +138,14 @@ This module provides built-in methods to run most/all remote-supported commands 
 
 ###### Examples of built-in command methods.
 ```python
-await server.commands.kick(targets=["all"]) // ":kick all"
-await server.commands.pm(targets=["player1", "player2"], text="Hello World!") // ":pm player1,player2 Hello World!"
-await server.commands.set_time(12) // ":time 12"
-await server.commands.set_weather(Weather.RAIN) // ":weather rain"
+await server.commands.kick(targets=["all"]) # // ":kick all"
+await server.commands.pm(targets=["player1", "player2"], text="Hello World!") # // ":pm player1,player2 Hello World!"
+await server.commands.set_time(12) # // ":time 12"
+await server.commands.set_weather(Weather.RAIN) # // ":weather rain"
 ```
 
 ##### Run a Command Directly
-The module provides a method to execute/run any remote command, even when no built-in method exists (yet).
+The module provides a method to run/execute any remote command, even when no built-in method exists (yet).
 
 ```python
 async def commands.run(
