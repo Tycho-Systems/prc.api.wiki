@@ -31,7 +31,7 @@ server = client.get_server()
 
 By default, all methods in the server handler are cached for `5` seconds. Since most data returned by the API is *not* live data and is usually cached for some durations, this is the approach we recommended going with.  
 
-As the package is designed around a main client, any server data cached can also be synced across the client per server. The example below clarifies this.
+As the package is designed around a single shared client, the server handler's cached data can and is synced across the client. The example below clarifies this.
 
 ```python
 async def one():
@@ -48,7 +48,9 @@ async def two():
 # ... two()
 ```
 
-This will work as long as the same main client is shared, even across different files.
+This will work as long as the same main client is shared, even across different files.  
+
+The server handler can identify and recognize which server each key belongs to, hence even after regenerating a key (via game server settings), the handler will still retrieve the synced data properly.
 
 ***
 
