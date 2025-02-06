@@ -8,10 +8,10 @@ from prc import PRC
 client = PRC()
 ```
 
-|      **Argument**     | **Description**                                                                                                                   |
+| **Argument**          | **Description**                                                                                                                   |
 |-----------------------|-----------------------------------------------------------------------------------------------------------------------------------|
 | `global_key?`         | PRC API global authorization key, if approved ([apply](https://apidocs.policeroleplay.community/for-developers/access-requests)). |
-| `default_server_key?` | Set a default private server key to use when calling `.get_server()` without providing a key.                                     |
+| `default_server_key?` | Set a default client-wide private server key to use for the private server handler.                                               |
 
 ***
 
