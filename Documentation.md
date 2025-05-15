@@ -10,7 +10,7 @@ client = PRC()
 
 | **Argument**          | **Description**                                                                                                                   |
 |-----------------------|-----------------------------------------------------------------------------------------------------------------------------------|
-| `global_key?`         | PRC API global authorization key, if approved ([~apply~](https://apidocs.policeroleplay.community/for-developers/access-requests))[^1]. |
+| `global_key?`         | PRC API global authorization key, if approved ([~apply~](https://apidocs.policeroleplay.community/for-developers/access-requests)). |
 | `default_server_key?` | Set a default client-wide private server key to use for the private server handler.                                               |
 
 ***
@@ -164,5 +164,3 @@ async def commands.run(
 ```python
 async def commands._raw(command: str)
 ```
-
-[^1]: As of January 2025, the global API request program has been temporarily paused.
