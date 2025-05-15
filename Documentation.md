@@ -92,19 +92,19 @@ async def server.get_vehicles() -> list[Vehicle]
 ### Module: Server Logs
 The `server.logs` module allows you to retrieve various logs from the server.
 
-#### Get Join Logs
+#### Get Access (Join/Leave) Logs
 
 > [!TIP]
 > After running this method, you can access the latest join date for a player at `ServerPlayer.joined_at`. The example below clarifies this.
 > ```python
 > players = await server.get_players()
-> await server.get_joins() # you can even get joins AFTER players
+> await server.get_access() # you can even get joins AFTER players
 > for player in players:
 >   print(player.joined_at or "no log found :(") # // datetime.datetime(2025, 1, 1, 1, 1, 1, 100000)
 > ```
 
 ```python
-async def logs.get_joins() -> List[JoinEntry]
+async def logs.get_access() -> List[AccessEntry]
 
 ```
 
