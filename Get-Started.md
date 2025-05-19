@@ -57,7 +57,7 @@ The server handler can identify and recognize which server each key belongs to, 
 #### Get Server Status
 
 > [!TIP]
-> After fetching server status, you can access the status directly from the handler (e.g. `server.name`)
+> After fetching server status, you can access most properties directly from the server handler. (e.g. `server.name`)
 
 ```python
 async def server.get_status() -> ServerStatus
@@ -65,11 +65,17 @@ async def server.get_status() -> ServerStatus
 
 #### Get Server Players
 
+> [!TIP]
+> After fetching server players, `Server.player_count` and `Server.staff_count` will be updated.
+
 ```python
 async def server.get_players() -> list[ServerPlayer]
 ```
 
 #### Get Server Join Queue
+
+> [!TIP]
+> After fetching server the join queue, `Server.queue_count` will be updated.
 
 ```python
 async def server.get_queue() -> list[QueuedPlayer]
@@ -82,6 +88,9 @@ async def server.get_bans() -> list[Player]
 ```
 
 #### Get Server Spawned Vehicles
+
+> [!TIP]
+> After fetching server vehicles and players (separately), `ServerPlayer.vehicle` will be accessible.
 
 ```python
 async def server.get_vehicles() -> list[Vehicle]
@@ -134,17 +143,18 @@ async def logs.get_mod_calls() -> list[ModCallEntry]
 > This module is relatively large; not all command methods are documented.
 
 The `server.commands` module allows you to interact with the PRC ER:LC server remote command execution API.  
-This module provides built-in methods to run most/all remote-supported commands with proper argument typings.
+This module provides built-in methods to run most/all remote-supported commands with convenient argument typing.
 
 ###### Examples of built-in command methods.
 ```python
 await server.commands.kick(targets=["all"]) # // ":kick all"
+await server.commands.kick(["all"]) # // ":kick all" - same as above, no need to specify parameter names
 await server.commands.pm(targets=["player1", "player2"], text="Hello World!") # // ":pm player1,player2 Hello World!"
 await server.commands.set_time(12) # // ":time 12"
 await server.commands.set_weather(Weather.RAIN) # // ":weather rain"
 ```
 
-##### Run a Command Directly
+##### Run a Command Safely
 The module provides a method to run/execute any remote command, even when no built-in method exists (yet).
 
 ```python
@@ -159,7 +169,7 @@ async def commands.run(
 ##### Run a Raw Command
 
 > [!CAUTION]
-> The raw `command` string is sent **AS-IS** to the API **WITH NO** sanitization. Be wary of what you pass in. Consider using `commands.run` or other built-in methods instead.
+> The raw `command` string is sent **AS-IS** to the API **WITH NO** sanitization. Be wary of what you pass in. Consider using `commands.run` or other safer built-in methods instead.
 
 ```python
 async def commands._raw(command: str)
