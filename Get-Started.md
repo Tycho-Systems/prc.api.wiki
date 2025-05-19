@@ -69,7 +69,7 @@ async def server.get_status() -> ServerStatus
 > After fetching server players, `Server.player_count` and `Server.staff_count` will be updated.
 
 ```python
-async def server.get_players() -> list[ServerPlayer]
+async def server.get_players() -> List[ServerPlayer]
 ```
 
 #### Get Server Join Queue
@@ -78,13 +78,13 @@ async def server.get_players() -> list[ServerPlayer]
 > After fetching server the join queue, `Server.queue_count` will be updated.
 
 ```python
-async def server.get_queue() -> list[QueuedPlayer]
+async def server.get_queue() -> List[QueuedPlayer]
 ```
 
 #### Get Server Bans
 
 ```python
-async def server.get_bans() -> list[Player]
+async def server.get_bans() -> List[Player]
 ```
 
 #### Get Server Spawned Vehicles
@@ -93,7 +93,7 @@ async def server.get_bans() -> list[Player]
 > After fetching server vehicles and players (separately), `ServerPlayer.vehicle` will be accessible.
 
 ```python
-async def server.get_vehicles() -> list[Vehicle]
+async def server.get_vehicles() -> List[Vehicle]
 ```
 
 ***
@@ -120,19 +120,19 @@ async def logs.get_access() -> List[AccessEntry]
 #### Get Kill Logs
 
 ```python
-async def logs.get_kill_logs() -> list[KillEntry]
+async def logs.get_kill_logs() -> List[KillEntry]
 ```
 
 #### Get Command Logs
 
 ```python
-async def logs.get_commands() -> list[CommandEntry]
+async def logs.get_commands() -> List[CommandEntry]
 ```
 
 #### Get Mod Call Logs
 
 ```python
-async def logs.get_mod_calls() -> list[ModCallEntry]
+async def logs.get_mod_calls() -> List[ModCallEntry]
 ```
 
 ***
@@ -160,8 +160,8 @@ The module provides a method to run/execute any remote command, even when no bui
 ```python
 async def commands.run(
     name: CommandName,
-    targets: Optional[list[CommandTargetPlayer]] = None,
-    args: Optional[list[CommandArg]] = None,
+    targets: Optional[List[CommandTargetPlayer]] = None,
+    args: Optional[List[CommandArg]] = None,
     text: Optional[str] = None,
 )
 ```
