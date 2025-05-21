@@ -120,7 +120,7 @@ async def logs.get_access() -> List[AccessEntry]
 #### Get Kill Logs
 
 ```python
-async def logs.get_kill_logs() -> List[KillEntry]
+async def logs.get_kills() -> List[KillEntry]
 ```
 
 #### Get Command Logs
